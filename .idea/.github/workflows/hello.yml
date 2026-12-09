@@ -14,3 +14,9 @@ jobs:
         run: echo 'Hola desde GitHub Actions'
       - name: Mostrar fecha
         run: date
+      - name: Comprobar lint
+        run: npm run lint
+      - name: Comprobar formato
+        run: npm run format:check
+      - name: Ejecutar pruebas unitarias
+        run: npm run test:unit
