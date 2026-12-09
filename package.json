@@ -1,0 +1,30 @@
+{
+  "name": "ci-cd",
+  "version": "1.0.0",
+  "description": "Retos CI/CD",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "test:unit": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pgarcer2003-png/ci-cd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/pgarcer2003-png/ci-cd/issues"
+  },
+  "homepage": "https://github.com/pgarcer2003-png/ci-cd#readme",
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.2",
+    "vitest": "^3.2.7"
+  }
+}
