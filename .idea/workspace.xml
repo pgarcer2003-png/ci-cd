@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="8d2fbd87-f057-4d9b-97a5-098b627de882" name="Changes" comment="reto 4">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.nvmrc" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.prettierignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+    <list default="true" id="8d2fbd87-f057-4d9b-97a5-098b627de882" name="Changes" comment="Crear proyecto base Node.js">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,32 +12,32 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "pgarcer2003-png"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;pgarcer2003-png&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/pgarcer2003-png/ci-cd.git",
-    "accountId": "c44d4e80-a563-44a3-b998-27d2e09aebf2"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/pgarcer2003-png/ci-cd.git&quot;,
+    &quot;accountId&quot;: &quot;c44d4e80-a563-44a3-b998-27d2e09aebf2&quot;
   },
-  "recentNewPullRequestHead": {
-    "server": {
-      "useHttp": false,
-      "host": "github.com",
-      "port": null,
-      "suffix": null
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
     },
-    "owner": "pgarcer2003-png",
-    "repository": "ci-cd"
+    &quot;owner&quot;: &quot;pgarcer2003-png&quot;,
+    &quot;repository&quot;: &quot;ci-cd&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NEJ4FxivVyUwQ17VUVkGU2y5EH" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -54,7 +51,8 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "feature/primera-pr",
+    "git-widget-placeholder": "#3 on feature/primera-pr",
+    "io.github.khopland.versionChecker.summaryShown": "1426576532",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
@@ -62,6 +60,11 @@
     "settings.editor.selected.configurable": "application.passwordSafe"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\A7Alumno21\Downloads\ci-cd\.idea\.github" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -86,6 +89,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="primer workflow" />
     <MESSAGE value="reto 4" />
-    <option name="LAST_COMMIT_MESSAGE" value="reto 4" />
+    <MESSAGE value="añadidos a reto 4" />
+    <MESSAGE value="Crear proyecto base Node.js" />
+    <option name="LAST_COMMIT_MESSAGE" value="Crear proyecto base Node.js" />
   </component>
 </project>
